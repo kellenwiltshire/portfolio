@@ -109,7 +109,7 @@ const Resume = () => {
       <div className="w-full flex flex-row items-center gap-2 justify-center mt-4">
         <Link
           className="inline-block rounded-lg px-4 py-1.5 text-base font-semibold leading-7 ring-1 ring-gray-900 dark:ring-gray-400 hover:ring-gray-900 dark:hover:ring-gray-200"
-          href="/Kellen Wiltshire Resume 2025.pdf"
+          href="/Kellen Wiltshire Resume 2026.pdf"
         >
           Download Resume
         </Link>
