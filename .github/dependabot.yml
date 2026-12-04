@@ -4,8 +4,8 @@ updates:
   - package-ecosystem: npm
     directory: /
     schedule:
-      # Use GitHub's manual Check for updates action; yearly is the minimum supported schedule.
-      interval: yearly
+      interval: weekly
+      day: monday
     cooldown:
       default-days: 7
     open-pull-requests-limit: 10
@@ -20,8 +20,8 @@ updates:
   - package-ecosystem: github-actions
     directory: /
     schedule:
-      # Use GitHub's manual Check for updates action; yearly is the minimum supported schedule.
-      interval: yearly
+      interval: weekly
+      day: monday
     cooldown:
       default-days: 7
     open-pull-requests-limit: 10
