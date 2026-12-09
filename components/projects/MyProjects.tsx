@@ -6,6 +6,7 @@ type Project = {
   name: string;
   role: string;
   imageUrl: string;
+  imageClassName?: string;
   bio: string;
   note?: string;
   websiteUrl?: string;
@@ -32,7 +33,8 @@ const projects: Project[] = [
   {
     name: "Homelab Infrastructure",
     role: "Personal Project",
-    imageUrl: "/homelab.webp",
+    imageUrl: "/unraid-logo.svg",
+    imageClassName: "w-52 rounded-2xl bg-gray-900 p-8 object-contain",
     bio: "I maintain an Unraid homelab for running and testing self-hosted services. The repository documents how I organize services into deployable stacks and keep development and production data in separate PostgreSQL databases.",
     githubUrl: "https://github.com/kellenwiltshire/homelab",
   },
@@ -66,7 +68,7 @@ export default function MyProjects() {
               className="flex flex-col gap-10 pt-12 sm:grid sm:grid-cols-[13rem_minmax(0,1fr)]"
             >
               <Image
-                className="w-52 rounded-2xl object-cover"
+                className={project.imageClassName ?? "w-52 rounded-2xl object-cover"}
                 src={project.imageUrl}
                 alt=""
                 width={208}
