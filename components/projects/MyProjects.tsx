@@ -5,7 +5,7 @@ import Image from "next/image";
 type Project = {
   name: string;
   role: string;
-  imageUrl?: string;
+  imageUrl: string;
   bio: string;
   note?: string;
   websiteUrl?: string;
@@ -32,6 +32,7 @@ const projects: Project[] = [
   {
     name: "Homelab Infrastructure",
     role: "Personal Project",
+    imageUrl: "/homelab.webp",
     bio: "I maintain an Unraid homelab for running and testing self-hosted services. The repository documents how I organize services into deployable stacks and keep development and production data in separate PostgreSQL databases.",
     githubUrl: "https://github.com/kellenwiltshire/homelab",
   },
@@ -64,15 +65,13 @@ export default function MyProjects() {
               key={project.name}
               className="flex flex-col gap-10 pt-12 sm:grid sm:grid-cols-[13rem_minmax(0,1fr)]"
             >
-              {project.imageUrl !== undefined && (
-                <Image
-                  className="w-52 rounded-2xl object-cover"
-                  src={project.imageUrl}
-                  alt=""
-                  width={208}
-                  height={208}
-                />
-              )}
+              <Image
+                className="w-52 rounded-2xl object-cover"
+                src={project.imageUrl}
+                alt=""
+                width={208}
+                height={208}
+              />
               <div className="max-w-xl sm:col-start-2">
                 <h3 className="text-lg font-semibold leading-8 tracking-tight">
                   {project.name}
