@@ -26,13 +26,13 @@ const projects: Project[] = [
     role: "Creator",
     imageUrl: "/sish-form-mailer.webp",
     bio: "I built a self-hosted form backend in Go with a web UI for creating forms and reviewing submissions. It saves each submission to PostgreSQL before sending email asynchronously, so submissions stay available even if email delivery fails.",
-    note: "I run SiSH on my own Unraid server using Docker Compose.",
+    note: "I host SiSH on my own server.",
     githubUrl: "https://github.com/kellenwiltshire/sish-form-mailer",
   },
   {
     name: "Homelab Infrastructure",
     role: "Personal Project",
-    bio: "I maintain an Unraid homelab with independently deployable Docker Compose stacks and remote access through Cloudflare Tunnel. It hosts development and production instances of SiSH Form Mailer, each with its own PostgreSQL database.",
+    bio: "I maintain an Unraid homelab for running and testing self-hosted services. The repository documents how I organize services into deployable stacks and keep development and production data in separate PostgreSQL databases.",
     githubUrl: "https://github.com/kellenwiltshire/homelab",
   },
   {
