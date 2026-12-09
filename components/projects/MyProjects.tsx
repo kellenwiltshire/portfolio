@@ -3,14 +3,13 @@ import LinkIcon from "components/logos/link-icon";
 import Image from "next/image";
 
 type Project = {
-  id?: string;
   name: string;
   role: string;
   imageUrl?: string;
   bio: string;
+  note?: string;
   websiteUrl?: string;
   githubUrl?: string;
-  relatedLink?: { href: string; label: string };
 };
 
 const projects: Project[] = [
@@ -27,11 +26,10 @@ const projects: Project[] = [
     role: "Creator",
     imageUrl: "/sish-form-mailer.webp",
     bio: "I built a self-hosted form backend in Go with a web UI for creating forms and reviewing submissions. It saves each submission to PostgreSQL before sending email asynchronously, so submissions stay available even if email delivery fails.",
+    note: "I run SiSH on my own Unraid server using Docker Compose.",
     githubUrl: "https://github.com/kellenwiltshire/sish-form-mailer",
-    relatedLink: { href: "#homelab", label: "How I host SiSH" },
   },
   {
-    id: "homelab",
     name: "Homelab Infrastructure",
     role: "Personal Project",
     bio: "I maintain an Unraid homelab with independently deployable Docker Compose stacks and remote access through Cloudflare Tunnel. It hosts development and production instances of SiSH Form Mailer, each with its own PostgreSQL database.",
@@ -64,7 +62,6 @@ export default function MyProjects() {
           {projects.map((project) => (
             <li
               key={project.name}
-              id={project.id}
               className="flex flex-col gap-10 pt-12 sm:grid sm:grid-cols-[13rem_minmax(0,1fr)]"
             >
               {project.imageUrl !== undefined && (
@@ -82,9 +79,11 @@ export default function MyProjects() {
                 </h3>
                 <p className="text-base leading-7">{project.role}</p>
                 <p className="mt-6 text-base leading-7">{project.bio}</p>
+                {project.note !== undefined && (
+                  <p className="mt-3 text-base leading-7">{project.note}</p>
+                )}
                 {(project.websiteUrl !== undefined ||
-                  project.githubUrl !== undefined ||
-                  project.relatedLink !== undefined) && (
+                  project.githubUrl !== undefined) && (
                   <ul
                     role="list"
                     className="mt-6 flex flex-wrap items-center gap-6"
@@ -108,16 +107,6 @@ export default function MyProjects() {
                         >
                           <span className="sr-only">{project.name} on GitHub</span>
                           <GithubIcon className="h-5 w-5" />
-                        </a>
-                      </li>
-                    )}
-                    {project.relatedLink !== undefined && (
-                      <li>
-                        <a
-                          href={project.relatedLink.href}
-                          className="text-sm underline underline-offset-4"
-                        >
-                          {project.relatedLink.label}
                         </a>
                       </li>
                     )}
