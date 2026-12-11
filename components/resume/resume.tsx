@@ -8,14 +8,12 @@ const activity = [
     job: { name: "Hootsuite", title: "Software Developer" },
     imageUrl: "/hootsuite_logo.jpg",
     comment: [
-      "Re-platformed Google social signup onto Google Identity Services with server-side token verification, passwordless account creation, backend-issued sessions, duplicate-account handling, and conversion tracking.",
-      "Built and launched a settings micro-frontend covering billing, teams and organizations, profile, security, and notifications, then migrated the surfaces off a legacy monolith behind feature flags with no downtime.",
-      "Designed a shared organization picker package with a Redux singleton store, React hooks, and design-system components, then migrated four applications to it and retired two legacy packages.",
-      "Delivered a plan-limit paywall across eight repositories, including backend limit responses, upgrade-and-resume flows, conversion tracking, and Playwright coverage.",
-      "Modernized signup and account setup by converting legacy JavaScript to TypeScript, moving to feature-oriented modules, and rebuilding the flow as an entitlement-aware single-page application.",
-      "Established React Query as the team's standard for API data fetching and rolled out structured request logging in the shared HTTP client.",
-      "Delivered billing and personalization features behind experiments, including additional seat purchasing, trial conversion options, entitlement provisioning, an AI writing assistant, and e-commerce homepage layouts.",
-      "Improved security and compliance by rolling out report-only Content Security Policy, fixing an XSS vector, removing third-party trackers from sign-in and billing pages, and shipping Quebec French-language support.",
+      "Re-platformed Google social signup across frontend and backend with server-side token verification, passwordless account creation, backend-issued sessions, and duplicate-account handling, shipped behind a feature flag with a staged rollout.",
+      "Built and launched a settings micro-frontend in about a month, then migrated billing, teams and organizations, profile, security, and notifications off a legacy monolith with no user-facing downtime.",
+      "Designed a shared organization picker package and migrated four applications to it within three weeks, retiring two legacy packages.",
+      "Delivered an end-to-end plan-limit paywall across eight repositories, including backend limit responses, upgrade-and-resume flows, conversion tracking, and Playwright coverage.",
+      "Hardened customer-facing surfaces with report-only Content Security Policy, an XSS fix, removal of third-party trackers from sign-in and billing, and remediation of credential exposure and internal tool access.",
+      "Modernized signup and account setup across five applications, established React Query and shared request logging, and delivered billing, AI-assisted writing, French-language support, and accessibility improvements.",
       "Rolled out an AI code review agent, Renovate policies, CODEOWNERS, and required status checks across six repositories. Interviewed, onboarded, and mentored developers, and owned production issues and escalations.",
     ],
     date: "January 2025 - Present",
@@ -56,7 +54,7 @@ const activity = [
 
 const Resume = () => {
   return (
-    <div className="w-full flex flex-row flex-wrap justify-center bg-white dark:bg-black text-black dark:text-white px-4 md:px-0">
+    <section id="experience" className="w-full flex flex-row flex-wrap justify-center bg-white dark:bg-black text-black dark:text-white px-4 md:px-0">
       <div className="w-full flex justify-center mb-6">
         <h2 className="font-semibold text-3xl ">My Experience</h2>
       </div>
@@ -122,7 +120,7 @@ const Resume = () => {
           LinkedIn
         </Link>
       </div>
-    </div>
+    </section>
   );
 };
 
