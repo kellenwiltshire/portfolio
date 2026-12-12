@@ -1,5 +1,6 @@
 import { Switch } from '@headlessui/react';
-import { SunIcon, MoonIcon } from '@heroicons/react/24/outline';
+import { SunIcon } from '@heroicons/react/24/outline';
+import { MoonIcon } from '@heroicons/react/24/solid';
 import React, { SetStateAction } from 'react';
 
 function classNames(...classes: Array<string>) {
@@ -18,8 +19,8 @@ export default function Toggle({
 			checked={isDarkMode}
 			onChange={setIsDarkMode}
 			className={classNames(
-				isDarkMode ? 'bg-nightowl-purple' : 'bg-gray-200',
-				'relative inline-flex flex-shrink-0 h-6 w-11 border-2 border-transparent rounded-full cursor-pointer transition-colors ease-in-out duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 dark:focus:ring-nightowl-blue dark:focus:ring-offset-nightowl-background',
+				isDarkMode ? 'bg-nightowl-blue' : 'bg-lightowl-accent',
+				'relative inline-flex flex-shrink-0 h-6 w-11 border-2 border-transparent rounded-full cursor-pointer transition-colors ease-in-out duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-lightowl-background focus:ring-lightowl-accent dark:focus:ring-nightowl-blue dark:focus:ring-offset-nightowl-background',
 			)}
 		>
 			<span className='sr-only'>Dark mode</span>
@@ -36,7 +37,7 @@ export default function Toggle({
 					)}
 					aria-hidden='true'
 				>
-					<SunIcon />
+					<SunIcon className='h-4 w-4 text-lightowl-foreground dark:text-nightowl-background' />
 				</span>
 				<span
 					className={classNames(
@@ -45,7 +46,7 @@ export default function Toggle({
 					)}
 					aria-hidden='true'
 				>
-					<MoonIcon />
+					<MoonIcon className='h-4 w-4 text-lightowl-foreground dark:text-nightowl-background' />
 				</span>
 			</span>
 		</Switch>

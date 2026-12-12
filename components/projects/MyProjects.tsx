@@ -32,7 +32,7 @@ const projects: Project[] = [
     name: "Homelab Infrastructure",
     role: "Personal Project",
     imageUrl: "/unraid-logo.svg",
-    imageClassName: "w-52 rounded-2xl bg-gray-900 p-8 object-contain",
+    imageClassName: "mx-auto w-full max-w-[13rem] rounded-2xl bg-gray-900 p-8 object-contain sm:mx-0 sm:w-52",
     bio: "I maintain an Unraid homelab for running and testing self-hosted services. The repository documents how I organize services into deployable stacks and keep development and production data in separate PostgreSQL databases.",
     githubUrl: "https://github.com/kellenwiltshire/homelab",
   },
@@ -46,27 +46,31 @@ const projects: Project[] = [
 
 export default function MyProjects() {
   return (
-    <section id="projects" className="bg-white dark:bg-nightowl-background text-black dark:text-nightowl-foreground py-24 md:py-32">
-      <div className="mx-auto grid max-w-7xl grid-cols-1 gap-x-8 gap-y-20 px-6 lg:px-8 xl:grid-cols-5">
+    <section id="projects" className="bg-lightowl-background dark:bg-nightowl-background text-lightowl-foreground dark:text-nightowl-foreground py-16 sm:py-20 lg:py-24">
+      <div className="mx-auto grid max-w-7xl grid-cols-1 gap-x-8 gap-y-12 px-4 sm:px-6 lg:gap-y-20 lg:px-8 xl:grid-cols-5">
         <div className="max-w-2xl xl:col-span-2">
           <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">
             Projects
           </h2>
+          <span
+            className="mt-4 block h-1 w-10 rounded-full bg-lightowl-accent dark:bg-nightowl-blue"
+            aria-hidden="true"
+          />
           <p className="mt-6 text-lg leading-8">
             A small sample of some of my personal projects
           </p>
         </div>
         <ul
           role="list"
-          className="-mt-12 space-y-12 divide-y divide-gray-200 dark:divide-nightowl-selection/40 xl:col-span-3"
+          className="space-y-5 xl:col-span-3"
         >
           {projects.map((project) => (
             <li
               key={project.name}
-              className="flex flex-col gap-10 pt-12 sm:grid sm:grid-cols-[13rem_minmax(0,1fr)]"
+              className="group flex flex-col gap-8 rounded-2xl border border-lightowl-border bg-lightowl-surface p-5 transition-colors hover:border-lightowl-accent dark:border-nightowl-selection/30 dark:bg-nightowl-selection/10 dark:hover:border-nightowl-blue/60 sm:grid sm:grid-cols-[13rem_minmax(0,1fr)] sm:gap-10 sm:p-6"
             >
               <Image
-                className={project.imageClassName ?? "w-52 rounded-2xl object-cover"}
+                className={project.imageClassName ?? "mx-auto w-full max-w-[13rem] rounded-2xl object-cover sm:mx-0 sm:w-52"}
                 src={project.imageUrl}
                 alt=""
                 width={208}
@@ -77,7 +81,7 @@ export default function MyProjects() {
                   {project.name}
                 </h3>
                 <p className="text-base leading-7">{project.role}</p>
-                <p className="mt-6 text-base leading-7">{project.bio}</p>
+                <p className="mt-4 text-base leading-7">{project.bio}</p>
                 {project.note !== undefined && (
                   <p className="mt-3 text-base leading-7">{project.note}</p>
                 )}
@@ -85,13 +89,13 @@ export default function MyProjects() {
                   project.githubUrl !== undefined) && (
                   <ul
                     role="list"
-                    className="mt-6 flex flex-wrap items-center gap-6"
+                    className="mt-4 flex flex-wrap items-center gap-x-6 gap-y-3 sm:mt-6"
                   >
                     {project.websiteUrl !== undefined && (
                       <li>
                         <a
                           href={project.websiteUrl}
-                          className="text-sm font-medium text-gray-600 hover:text-black dark:text-nightowl-blue dark:hover:text-nightowl-cyan"
+                          className="text-sm font-medium text-lightowl-purple hover:text-lightowl-accent dark:text-nightowl-blue dark:hover:text-nightowl-cyan"
                         >
                           Website
                         </a>
@@ -101,7 +105,7 @@ export default function MyProjects() {
                       <li>
                         <a
                           href={project.githubUrl}
-                          className="text-sm font-medium text-gray-600 hover:text-black dark:text-gray-300 dark:hover:text-white"
+                          className="text-sm font-medium text-lightowl-purple hover:text-lightowl-accent dark:text-nightowl-blue dark:hover:text-nightowl-cyan"
                         >
                           GitHub
                         </a>

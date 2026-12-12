@@ -1,7 +1,7 @@
 const Summary = () => {
   return (
-    <div className="mx-auto max-w-7xl py-12 px-4 sm:px-6 lg:px-8">
-      <p className="text-center text-black dark:text-nightowl-foreground">
+    <div className="mx-auto max-w-3xl px-4 py-10 sm:px-6 sm:py-12">
+      <p className="text-center text-base leading-7 text-lightowl-foreground dark:text-nightowl-foreground">
         Full-stack software developer with 5+ years of experience building
         customer-facing products and services, with a strong frontend focus
         across React/TypeScript micro-frontends and backend services. Owns

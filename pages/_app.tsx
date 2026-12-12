@@ -10,7 +10,7 @@ function MyApp({ Component, pageProps }: AppProps) {
 
   const themeClassName = isDarkMode
     ? "dark bg-nightowl-background text-nightowl-foreground"
-    : "bg-white text-black";
+    : "bg-lightowl-background text-lightowl-foreground";
 
   return (
     <div className={`min-h-screen font-ubuntu ${themeClassName}`}>
