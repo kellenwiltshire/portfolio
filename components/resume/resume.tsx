@@ -109,7 +109,7 @@ const Resume = () => {
               </li>
             ))}
           </ul>
-          <div className="w-full flex flex-wrap items-center gap-2">
+          <div className="w-full flex flex-wrap items-center gap-2 justify-center">
             <Link
               className="inline-block rounded-lg px-4 py-1.5 text-base font-semibold leading-7 ring-1 ring-lightowl-border hover:ring-lightowl-accent hover:text-lightowl-accent dark:ring-nightowl-selection dark:hover:ring-nightowl-blue dark:hover:text-nightowl-blue"
               href="/2027 Kellen Wiltshire.pdf"
