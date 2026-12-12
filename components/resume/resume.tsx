@@ -54,71 +54,76 @@ const activity = [
 
 const Resume = () => {
   return (
-    <section id="experience" className="w-full flex flex-row flex-wrap justify-center bg-white dark:bg-black text-black dark:text-white px-4 md:px-0">
-      <div className="w-full flex justify-center mb-6">
-        <h2 className="font-semibold text-3xl ">My Experience</h2>
-      </div>
-      <ul role="list" className="-mb-8">
-        {activity.map((activityItem, activityItemIdx) => (
-          <li key={activityItem.id}>
-            <div className="relative pb-8">
-              {activityItemIdx !== activity.length - 1 ? (
-                <span
-                  className="absolute top-5 left-5 -ml-px h-full w-0.5 bg-gray-200"
-                  aria-hidden="true"
-                />
-              ) : null}
-              <div className="relative flex max-w-7xl items-start space-x-3">
-                <>
-                  <div className="relative">
+    <section
+      id="experience"
+      className="bg-lightowl-background py-16 text-lightowl-foreground dark:bg-nightowl-background dark:text-nightowl-foreground sm:py-20 lg:py-24"
+    >
+      <div className="mx-auto grid max-w-7xl grid-cols-1 gap-x-8 gap-y-12 px-4 sm:px-6 lg:gap-y-20 lg:px-8 xl:grid-cols-5">
+        <div className="max-w-2xl xl:col-span-2">
+          <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">
+            My Experience
+          </h2>
+          <span
+            className="mt-4 block h-1 w-10 rounded-full bg-lightowl-accent dark:bg-nightowl-blue"
+            aria-hidden="true"
+          />
+          <p className="mt-6 text-lg leading-8">
+            Experience across product engineering, frontend platforms, and cloud
+            infrastructure.
+          </p>
+        </div>
+        <div className="space-y-5 xl:col-span-3">
+          <ul role="list" className="space-y-5">
+            {activity.map((activityItem) => (
+              <li key={activityItem.id}>
+                <article className="rounded-2xl border border-lightowl-border bg-lightowl-surface p-5 transition-colors hover:border-lightowl-accent dark:border-nightowl-selection/30 dark:bg-nightowl-selection/10 dark:hover:border-nightowl-blue/60 sm:p-6">
+                  <div className="flex items-start gap-4 sm:gap-5">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
-                      className="flex h-10 w-10 items-center justify-center rounded-full bg-gray-400 ring-8 ring-white dark:ring-black"
+                      className="h-12 w-12 shrink-0 rounded-full bg-lightowl-border object-cover dark:bg-nightowl-selection/30"
                       src={activityItem.imageUrl}
                       alt=""
                     />
-                  </div>
-                  <div className="min-w-0 flex-1">
-                    <div>
-                      <div>
-                        <p className="font-medium text-base">
-                          {activityItem.job.name}
-                        </p>
-                        <p className="font-small text-small">
-                          {activityItem.job.title}
+                    <div className="min-w-0 flex-1">
+                      <div className="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4">
+                        <div>
+                          <h3 className="text-lg font-semibold leading-7 tracking-tight">
+                            {activityItem.job.name}
+                          </h3>
+                          <p className="text-sm leading-6">
+                            {activityItem.job.title}
+                          </p>
+                        </div>
+                        <p className="text-sm text-lightowl-foreground/65 dark:text-nightowl-foreground/65">
+                          {activityItem.date}
                         </p>
                       </div>
-                      <p className="mt-0.5 text-sm text-gray-500">
-                        {activityItem.date}
-                      </p>
-                    </div>
-                    <div className="mt-2 text-sm">
-                      <ul className="list-disc">
-                        {activityItem.comment.map((com, i) => {
-                          return <li key={i}>{com}</li>;
-                        })}
-                      </ul>
                     </div>
                   </div>
-                </>
-              </div>
-            </div>
-          </li>
-        ))}
-      </ul>
-      <div className="w-full flex flex-row items-center gap-2 justify-center mt-4">
-        <Link
-          className="inline-block rounded-lg px-4 py-1.5 text-base font-semibold leading-7 ring-1 ring-gray-900 dark:ring-gray-400 hover:ring-gray-900 dark:hover:ring-gray-200"
-          href="/2027 Kellen Wiltshire.pdf"
-        >
-          Download Resume
-        </Link>
-        <Link
-          className="inline-block rounded-lg px-4 py-1.5 text-base font-semibold leading-7 ring-1 ring-gray-900 dark:ring-gray-400 hover:ring-gray-900 dark:hover:ring-gray-200"
-          href="https://linkedin.com/in/kellenwiltshire"
-        >
-          LinkedIn
-        </Link>
+                  <ul className="mt-4 list-disc space-y-1 pl-5 text-sm leading-6 sm:pl-[4.25rem]">
+                    {activityItem.comment.map((com, i) => (
+                      <li key={i}>{com}</li>
+                    ))}
+                  </ul>
+                </article>
+              </li>
+            ))}
+          </ul>
+          <div className="flex flex-wrap items-center gap-2">
+            <Link
+              className="inline-block rounded-lg px-4 py-1.5 text-base font-semibold leading-7 ring-1 ring-lightowl-border hover:ring-lightowl-accent hover:text-lightowl-accent dark:ring-nightowl-selection dark:hover:ring-nightowl-blue dark:hover:text-nightowl-blue"
+              href="/2027 Kellen Wiltshire.pdf"
+            >
+              Download Resume
+            </Link>
+            <Link
+              className="inline-block rounded-lg px-4 py-1.5 text-base font-semibold leading-7 ring-1 ring-lightowl-border hover:ring-lightowl-accent hover:text-lightowl-accent dark:ring-nightowl-selection dark:hover:ring-nightowl-blue dark:hover:text-nightowl-blue"
+              href="https://linkedin.com/in/kellenwiltshire"
+            >
+              LinkedIn
+            </Link>
+          </div>
+        </div>
       </div>
     </section>
   );

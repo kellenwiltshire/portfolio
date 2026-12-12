@@ -5,12 +5,12 @@ import "../styles/globals.css";
 import { useState } from "react";
 
 function MyApp({ Component, pageProps }: AppProps) {
-  const [isDarkMode, setIsDarkMode] = useState<boolean>(false);
+  const [isDarkMode, setIsDarkMode] = useState<boolean>(true);
   const router = useRouter();
 
   const themeClassName = isDarkMode
-    ? "dark bg-black text-white"
-    : "bg-white text-black";
+    ? "dark bg-nightowl-background text-nightowl-foreground"
+    : "bg-lightowl-background text-lightowl-foreground";
 
   return (
     <div className={`min-h-screen font-ubuntu ${themeClassName}`}>
