@@ -19,7 +19,7 @@ const Hero = ({
             <h1 className="text-4xl font-bold tracking-tight text-center sm:text-6xl text-black dark:text-white">
               Kellen Wiltshire
             </h1>
-            <p className="mt-6 text-lg leading-8 text-gray-600 text-center">
+            <p className="mt-6 text-lg leading-8 text-gray-600 dark:text-gray-300 text-center">
               Software Developer at Hootsuite
             </p>
             <div className="mt-8 flex gap-x-4 justify-center">
@@ -30,6 +30,17 @@ const Hero = ({
                 Contact Me
               </a>
             </div>
+            <nav aria-label="Main" className="mt-8 flex justify-center gap-6 text-sm font-medium">
+              <a className="text-gray-600 hover:text-black dark:text-gray-300 dark:hover:text-white" href="#experience">
+                Experience
+              </a>
+              <a className="text-gray-600 hover:text-black dark:text-gray-300 dark:hover:text-white" href="#projects">
+                Projects
+              </a>
+              <a className="text-gray-600 hover:text-black dark:text-gray-300 dark:hover:text-white" href="mailto:contact@kellenwiltshire.com">
+                Contact
+              </a>
+            </nav>
           </div>
         </div>
       </div>

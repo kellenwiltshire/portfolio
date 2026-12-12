@@ -8,13 +8,13 @@ const activity = [
     job: { name: "Hootsuite", title: "Software Developer" },
     imageUrl: "/hootsuite_logo.jpg",
     comment: [
-      "Re-platformed Google social signup onto Google Identity Services across frontend and backend: server-side token verification passwordless account creation, backend-issued sessions replacing client-submitted passwords, and duplicate-account handling for existing emails, shipped behind a feature flag with staged rollout.",
-      "Launched a new settings micro-frontend from scratch and migrated multiple micro-frontends off a legacy monolith incrementally behind feature flags, with no user-facing downtime.",
-      "Established the team’s standard for API data fetching after running comparative spikes on state initialization and error handling; implemented structured request logging in the shared HTTP client and rolled it out across consuming applications",
-      "Delivered revenue-facing billing flows including additional seat purchasing with post-checkout routing, seat and pricing calculation at payment time, trial-versus-immediate conversion options, and entitlement provisioning for paid add-ons.",
-      "Modernized a legacy signup codebase by restructuring it into feature-oriented modules, converting JavaScript to TypeScript, and adding shared linting, unused-code detection, and dependency validation to pre-commit and CI.",
-      "Partnered with security, product, design, and QA to roll out authentication, billing, and navigation changes; owned production issues and SLA-bound escalations for systems shipped.",
-      "Interviewed candidates, onboarded junior developers, and mentored engineers through pairing and code review; created reusable tooling and conventions that made team practices more consistent.",
+      "Re-platformed Google social signup across frontend and backend with server-side token verification, passwordless account creation, backend-issued sessions, and duplicate-account handling, shipped behind a feature flag with a staged rollout.",
+      "Built and launched a settings micro-frontend in about a month, then migrated billing, teams and organizations, profile, security, and notifications off a legacy monolith with no user-facing downtime.",
+      "Designed a shared organization picker package and migrated four applications to it within three weeks, retiring two legacy packages.",
+      "Delivered an end-to-end plan-limit paywall across eight repositories, including backend limit responses, upgrade-and-resume flows, conversion tracking, and Playwright coverage.",
+      "Hardened customer-facing surfaces with report-only Content Security Policy, an XSS fix, removal of third-party trackers from sign-in and billing, and remediation of credential exposure and internal tool access.",
+      "Modernized signup and account setup across five applications, established React Query and shared request logging, and delivered billing, AI-assisted writing, French-language support, and accessibility improvements.",
+      "Rolled out an AI code review agent, Renovate policies, CODEOWNERS, and required status checks across six repositories. Interviewed, onboarded, and mentored developers, and owned production issues and escalations.",
     ],
     date: "January 2025 - Present",
   },
@@ -54,7 +54,7 @@ const activity = [
 
 const Resume = () => {
   return (
-    <div className="w-full flex flex-row flex-wrap justify-center bg-white dark:bg-black text-black dark:text-white px-4 md:px-0">
+    <section id="experience" className="w-full flex flex-row flex-wrap justify-center bg-white dark:bg-black text-black dark:text-white px-4 md:px-0">
       <div className="w-full flex justify-center mb-6">
         <h2 className="font-semibold text-3xl ">My Experience</h2>
       </div>
@@ -109,7 +109,7 @@ const Resume = () => {
       <div className="w-full flex flex-row items-center gap-2 justify-center mt-4">
         <Link
           className="inline-block rounded-lg px-4 py-1.5 text-base font-semibold leading-7 ring-1 ring-gray-900 dark:ring-gray-400 hover:ring-gray-900 dark:hover:ring-gray-200"
-          href="/Kellen Wiltshire Resume 2026.pdf"
+          href="/2027 Kellen Wiltshire.pdf"
         >
           Download Resume
         </Link>
@@ -120,7 +120,7 @@ const Resume = () => {
           LinkedIn
         </Link>
       </div>
-    </div>
+    </section>
   );
 };
 
