@@ -16,8 +16,8 @@ const Home = ({
     <div>
       <Hero isDarkMode={isDarkMode} setIsDarkMode={setIsDarkMode} />
       <Summary />
-      <Resume />
       <MyProjects />
+      <Resume />
       <Footer />
     </div>
   );
