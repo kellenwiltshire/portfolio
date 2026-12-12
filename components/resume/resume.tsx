@@ -54,7 +54,7 @@ const activity = [
 
 const Resume = () => {
   return (
-    <section id="experience" className="w-full flex flex-row flex-wrap justify-center bg-white dark:bg-black text-black dark:text-white px-4 md:px-0">
+    <section id="experience" className="w-full flex flex-row flex-wrap justify-center bg-white dark:bg-nightowl-background text-black dark:text-nightowl-foreground px-4 md:px-0">
       <div className="w-full flex justify-center mb-6">
         <h2 className="font-semibold text-3xl ">My Experience</h2>
       </div>
@@ -64,7 +64,7 @@ const Resume = () => {
             <div className="relative pb-8">
               {activityItemIdx !== activity.length - 1 ? (
                 <span
-                  className="absolute top-5 left-5 -ml-px h-full w-0.5 bg-gray-200"
+                  className="absolute top-5 left-5 -ml-px h-full w-0.5 bg-gray-200 dark:bg-nightowl-selection/40"
                   aria-hidden="true"
                 />
               ) : null}
@@ -73,7 +73,7 @@ const Resume = () => {
                   <div className="relative">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
-                      className="flex h-10 w-10 items-center justify-center rounded-full bg-gray-400 ring-8 ring-white dark:ring-black"
+                      className="flex h-10 w-10 items-center justify-center rounded-full bg-gray-400 ring-8 ring-white dark:ring-nightowl-background"
                       src={activityItem.imageUrl}
                       alt=""
                     />
@@ -88,7 +88,7 @@ const Resume = () => {
                           {activityItem.job.title}
                         </p>
                       </div>
-                      <p className="mt-0.5 text-sm text-gray-500">
+                      <p className="mt-0.5 text-sm text-gray-500 dark:text-nightowl-foreground/65">
                         {activityItem.date}
                       </p>
                     </div>
@@ -108,7 +108,7 @@ const Resume = () => {
       </ul>
       <div className="w-full flex flex-row items-center gap-2 justify-center mt-4">
         <Link
-          className="inline-block rounded-lg px-4 py-1.5 text-base font-semibold leading-7 ring-1 ring-gray-900 dark:ring-gray-400 hover:ring-gray-900 dark:hover:ring-gray-200"
+          className="inline-block rounded-lg px-4 py-1.5 text-base font-semibold leading-7 ring-1 ring-gray-900 dark:ring-nightowl-selection dark:hover:ring-nightowl-blue dark:hover:text-nightowl-blue"
           href="/2027 Kellen Wiltshire.pdf"
         >
           Download Resume

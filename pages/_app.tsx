@@ -5,11 +5,11 @@ import "../styles/globals.css";
 import { useState } from "react";
 
 function MyApp({ Component, pageProps }: AppProps) {
-  const [isDarkMode, setIsDarkMode] = useState<boolean>(false);
+  const [isDarkMode, setIsDarkMode] = useState<boolean>(true);
   const router = useRouter();
 
   const themeClassName = isDarkMode
-    ? "dark bg-black text-white"
+    ? "dark bg-nightowl-background text-nightowl-foreground"
     : "bg-white text-black";
 
   return (

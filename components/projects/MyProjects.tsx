@@ -46,7 +46,7 @@ const projects: Project[] = [
 
 export default function MyProjects() {
   return (
-    <section id="projects" className="bg-white dark:bg-black text-black dark:text-white py-24 md:py-32">
+    <section id="projects" className="bg-white dark:bg-nightowl-background text-black dark:text-nightowl-foreground py-24 md:py-32">
       <div className="mx-auto grid max-w-7xl grid-cols-1 gap-x-8 gap-y-20 px-6 lg:px-8 xl:grid-cols-5">
         <div className="max-w-2xl xl:col-span-2">
           <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">
@@ -58,7 +58,7 @@ export default function MyProjects() {
         </div>
         <ul
           role="list"
-          className="-mt-12 space-y-12 divide-y divide-gray-200 xl:col-span-3"
+          className="-mt-12 space-y-12 divide-y divide-gray-200 dark:divide-nightowl-selection/40 xl:col-span-3"
         >
           {projects.map((project) => (
             <li
@@ -91,7 +91,7 @@ export default function MyProjects() {
                       <li>
                         <a
                           href={project.websiteUrl}
-                          className="text-sm font-medium text-gray-600 hover:text-black dark:text-gray-300 dark:hover:text-white"
+                          className="text-sm font-medium text-gray-600 hover:text-black dark:text-nightowl-blue dark:hover:text-nightowl-cyan"
                         >
                           Website
                         </a>

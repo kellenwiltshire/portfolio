@@ -7,6 +7,17 @@ module.exports = {
 	darkMode: 'class',
 	theme: {
 		extend: {
+			colors: {
+				nightowl: {
+					background: '#011627',
+					foreground: '#d6deeb',
+					blue: '#82aaff',
+					cyan: '#7fdbca',
+					purple: '#c792ea',
+					green: '#addb67',
+					selection: '#5f7e97',
+				},
+			},
 			fontFamily: {
 				ubuntu: 'Ubuntu',
 			},
